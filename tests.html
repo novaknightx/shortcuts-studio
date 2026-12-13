@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https: http:; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <title>Shortcuts Studio — Phase 1 Tests</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { height: auto; min-height: 100vh; padding: 28px; }
+    .test-wrap { max-width: 820px; margin: 0 auto; }
+    .test-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+    .test-summary { font-size: 14px; font-weight: 700; padding: 8px 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); }
+    .test-summary.pass { color: #34c759; border-color: rgba(52, 199, 89, 0.4); }
+    .test-summary.fail { color: var(--danger); border-color: rgba(235, 0, 40, 0.5); }
+    .test-row { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; display: flex; align-items: baseline; gap: 12px; }
+    .test-badge { font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px; min-width: 50px; text-align: center; }
+    .test-badge.pass { background: rgba(52, 199, 89, 0.16); color: #34c759; }
+    .test-badge.fail { background: rgba(235, 0, 40, 0.16); color: var(--danger); }
+    .test-name { font-weight: 700; font-size: 13.5px; }
+    .test-detail { margin-left: auto; font-size: 12px; color: var(--text-muted); text-align: right; max-width: 340px; }
+  </style>
+</head>
+<body>
+  <div class="test-wrap">
+    <div class="test-head">
+      <div>
+        <h1 class="page-title">Shortcuts Studio — Phase 1 Tests</h1>
+        <p style="margin:4px 0 0;color:var(--text-muted);font-size:13px;">Automated checks for Phase 1 fixes, branding clean-up, and new actions.</p>
+      </div>
+      <div class="test-summary" id="test-summary">Running...</div>
+    </div>
+    <div id="test-results"></div>
+  </div>
+  <script src="actions.js"></script>
+  <script src="tests.js"></script>
+</body>
+</html>

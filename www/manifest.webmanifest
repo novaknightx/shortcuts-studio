@@ -1,0 +1,19 @@
+{
+  "name": "Shortcuts Studio",
+  "short_name": "Shortcuts",
+  "description": "Your visual workflow automation studio — build and run shortcuts anywhere.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0a0a",
+  "theme_color": "#eb0028",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
